@@ -1,43 +1,221 @@
-<!DOCTYPE html>
-<html lang="es-mx">
+<!doctype html>
+<html lang="es-CO">
 <head>
-    <meta charset="UTF-8"> 
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portafolio</title>
-    <link rel="stylesheet" href="styles/style.css">
-
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f7f3">
+  <meta name="description" content="Portafolio de Dywrench: Juan Pablo Velásquez Hernández, estudiante próximo a octavo semestre de Ingeniería de Sistemas en Bogotá. Atención al usuario, soporte TI y desarrollo junior.">
+  <meta name="author" content="Juan Pablo Velásquez Hernández">
+  <title>Dywrench | Juan Pablo Velásquez Hernández</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <script src="scripts/main.js" defer></script>
 </head>
 <body>
-    <header class = "header">
-        <nav class="header_menu">
-            <a class="header__menu__link" href="index.html">Home</a>
-            <a class="header__menu__link" href="about.html">Sobre mi</a>
+  <a class="skip-link" href="#main">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Dywrench, inicio"><span class="brand-mark" aria-hidden="true"><span class="logo-d">D</span><span class="logo-cut"></span></span><span class="brand-text">Dywrench<span> / portafolio</span></span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden><span class="menu-lines" aria-hidden="true"></span><span>Menú</span></button>
+      <nav class="nav-links" id="nav-links" aria-label="Navegación principal">
+        <a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#habilidades">Habilidades</a><a href="#sobre-mi">Formación</a>
+        <a class="nav-contact" href="#contacto">Contacto <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero container" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="location"><span class="location-dot" aria-hidden="true"></span> Bogotá, Colombia <span class="location-divider">·</span> Próximo a 8.º semestre</p>
+        <h1 id="hero-title">Juan Pablo<br>Velásquez<br><span>Hernández.</span></h1>
+        <p class="hero-role">Soporte TI <span>&amp;</span> desarrollo junior</p>
+        <p class="hero-intro">Estudiante de Ingeniería de Sistemas, próximo a iniciar octavo semestre (2027-1), con experiencia en atención y orientación a usuarios. Me interesa aplicar mis conocimientos en programación, configuración de entornos y resolución de problemas en soporte TI de primer nivel y desarrollo junior.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#proyectos">Explorar proyectos <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/Dywrench" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <aside class="profile-panel" aria-label="Áreas de interés y formación">
+        <div class="panel-top"><span class="panel-label">Áreas de enfoque</span><span class="panel-dot" aria-hidden="true"></span></div>
+        <div class="monogram" aria-label="Identidad Dywrench"><span class="hero-emblem" aria-hidden="true"><span class="logo-d">D</span><span class="logo-cut"></span></span><span class="hero-wordmark">dywrench<span>.</span></span></div>
+        <div class="panel-content">
+          <div class="focus-row"><span class="focus-icon" aria-hidden="true">&gt;_</span><div><strong>Soporte TI</strong><span>Configuración, integración y diagnóstico</span></div></div>
+          <div class="focus-row"><span class="focus-icon code-icon" aria-hidden="true">{ }</span><div><strong>Desarrollo junior</strong><span>Java, APIs, web y aplicaciones</span></div></div>
+        </div>
+        <div class="panel-footer"><span>Ing. de Sistemas · 2027-1</span><span>Inglés B2</span></div>
+      </aside>
+    </section>
 
-        </nav>
-    </header>
-    <main class="presentacion">
-        <section class="presentacion__contenido">
-            <h1 class="presentacion__contenido__titulo">
-                Eleve tu negocio digital a otro nivel 
-                <strong class="titulo-destaque">con un Front-end de calidad!
-                </strong></h1>
-                <p class="presentacion__contenido__texto">¡Hola! Soy Ana García, desarrolladora Front-end con
-                    especialización en React, HTML y CSS. Ayudo a pequeños
-                    negocios y diseñadores a llevar a cabo buenas ideas.
-                    ¿Hablamos?
-
-                </p>
-                <div class = "presentacion__enlaces">
-                    <h2 class = "presentacion_enlaces_subtitulo">Accede a mis redes</h2>
-                    <a class="presentacion_enlaces__link" href="https://instagram.com/"><img src="assets/instagram.png">Instagram</a>
-                    <a class="presentacion_enlaces__link" href="https://github.com/"><img src="assets/github.png">GitHub</a>
+    <section class="projects-section section" id="proyectos" aria-labelledby="projects-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">Trabajo seleccionado</p><h2 id="projects-title">Proyectos</h2></div>
+          <p>Aplicaciones, prácticas e integraciones respaldadas por repositorios públicos y código fuente.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-visual api-visual" aria-label="Esquema de las rutas REST implementadas">
+              <div class="visual-header"><span class="visual-indicator" aria-hidden="true"></span><span>foroAlura / API REST</span><span class="visual-tag">JAVA</span></div>
+              <div class="api-path"><span>GET</span><code>/topicos</code></div>
+              <div class="api-path"><span>POST</span><code>/topicos</code></div>
+              <div class="api-path"><span>PUT</span><code>/topicos/<span class="muted-code">{id}</span></code></div>
+              <div class="api-path"><span>DELETE</span><code>/topicos/<span class="muted-code">{id}</span></code></div>
+              <div class="visual-foot"><span>Tokens JWT</span><span>Persistencia JPA</span></div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Backend · API REST</p>
+              <h3>foroAlura</h3>
+              <p>API de un foro con operaciones CRUD para tópicos, registro e inicio de sesión de usuarios, manejo de tokens JWT y acceso a datos mediante JPA.</p>
+              <ul class="tags" aria-label="Tecnologías de foroAlura"><li>Java</li><li>Spring Boot</li><li>Spring Security</li><li>PostgreSQL</li><li>JWT</li></ul>
+              <div class="project-links"><a href="https://github.com/Dywrench/foroAlura" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a><a class="evidence-link" href="https://github.com/Dywrench/foroAlura/blob/main/src/main/java/com/example/alura/controller/TopicoController.java" target="_blank" rel="noopener noreferrer">Controlador REST <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="project-card featured">
+            <div class="project-visual game-visual" aria-label="Componentes de lógica del proyecto MonsterEscape">
+              <div class="visual-header"><span class="visual-indicator" aria-hidden="true"></span><span>MonsterEscape / Unity</span><span class="visual-tag">C#</span></div>
+              <div class="game-diagram">
+                <div class="logic-node node-player">PlayerController<span>Movimiento · curación</span></div>
+                <div class="diagram-connector" aria-hidden="true"><span></span><span></span></div>
+                <div class="logic-children">
+                  <div class="logic-node">EnemyFollow<span>NavMesh · combate</span></div>
+                  <div class="logic-node">MedievalHud<span>Vida · puntuación</span></div>
                 </div>
-        </section>
-            <img class="presentacion__imagen" src="assets/Imagem (1).png" alt="Foto de Ana García desarrolando un proyecto">
-    </main>
-    <footer class = "footer">
-        <p>Desarrollado Por Juan Pablo Velasquez Hernandez</p>
-    </footer>
+              </div>
+              <div class="visual-foot"><span>Unity · C#</span><span>Input System · URP</span></div>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Proyecto académico · Videojuegos</p>
+              <h3>MonsterEscape</h3>
+              <p>Videojuego de laberinto en Unity. Incluye movimiento, recolección, sistema de vida y puntuación, enemigos que siguen al jugador mediante NavMesh e interfaz de juego.</p>
+              <ul class="tags" aria-label="Tecnologías de MonsterEscape"><li>C#</li><li>Unity</li><li>NavMesh</li><li>Input System</li><li>URP</li></ul>
+              <div class="project-links"><a href="https://github.com/Dywrench/MonsterEscape" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a><a class="evidence-link" href="https://github.com/Dywrench/MonsterEscape/tree/main/Assets/Scripts" target="_blank" rel="noopener noreferrer">Scripts del juego <span aria-hidden="true">↗</span></a></div>
+            </div>
+          </article>
+          <article class="project-card compact">
+            <div class="compact-top"><span class="project-symbol symbol-terminal" aria-hidden="true">&gt;_</span><p class="project-type">Soporte TI · Integración</p></div>
+            <h3>Joy2WDance Portable</h3>
+            <p>Integración de JoyDance y Joy2Win para Windows. Scripts de preparación y arranque, comprobación de Python, entorno virtual, dependencias y guía de configuración de Bluetooth y vJoy.</p>
+            <ul class="tags" aria-label="Tecnologías de Joy2WDance Portable"><li>Windows</li><li>Batch</li><li>Python / venv</li><li>Bluetooth</li></ul>
+            <div class="project-links"><a href="https://github.com/Dywrench/Joy2WDance-Portable" target="_blank" rel="noopener noreferrer">Ver integración <span aria-hidden="true">↗</span></a><a class="evidence-link" href="https://github.com/Dywrench/Joy2WDance-Portable/blob/main/Setup_Portable.bat" target="_blank" rel="noopener noreferrer">Script de instalación <span aria-hidden="true">↗</span></a></div>
+            <small class="credit-note">Integración de herramientas de terceros, reconocidas en el README.</small>
+          </article>
+          <article class="project-card compact">
+            <div class="compact-top"><span class="project-symbol symbol-data" aria-hidden="true">DB</span><p class="project-type">Backend · Datos</p></div>
+            <h3>LiterAlura</h3>
+            <p>Catálogo de libros por consola que consulta Gutendex mediante HTTP, procesa JSON y permite registrar y consultar libros y autores por criterios como idioma y año.</p>
+            <ul class="tags" aria-label="Tecnologías de LiterAlura"><li>Java</li><li>Spring Boot</li><li>Gson</li><li>JPA</li><li>PostgreSQL</li></ul>
+            <div class="project-links"><a href="https://github.com/Dywrench/LiterAlura" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a><a class="evidence-link" href="https://github.com/Dywrench/LiterAlura/blob/main/src/main/java/com/example/LiterAlura/model/GutendexClient.java" target="_blank" rel="noopener noreferrer">Cliente HTTP <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card compact">
+            <div class="compact-top"><span class="project-symbol symbol-web" aria-hidden="true">&lt;/&gt;</span><p class="project-type">Web · Backend / frontend</p></div>
+            <h3>Gestión de zoológico</h3>
+            <p>Dos repositorios relacionados: API de animales con Express y Mongoose, y cliente Angular con servicio HTTP para consultar y registrar datos.</p>
+            <ul class="tags" aria-label="Tecnologías de la gestión de zoológico"><li>Node.js</li><li>Express</li><li>Mongoose</li><li>Angular</li><li>TypeScript</li></ul>
+            <div class="project-links"><a href="https://github.com/Dywrench/apizoologico_dry" target="_blank" rel="noopener noreferrer">API <span aria-hidden="true">↗</span></a><a href="https://github.com/Dywrench/webzoologico" target="_blank" rel="noopener noreferrer">Frontend Angular <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card compact">
+            <div class="compact-top"><span class="project-symbol symbol-mobile" aria-hidden="true"><span class="phone-shape"></span></span><p class="project-type">Móvil · Práctica Android</p></div>
+            <h3>PokedexAndroid</h3>
+            <p>Práctica de desarrollo móvil con Kotlin y Jetpack Compose. Implementa una pantalla de ficha de Pokémon y un modelo de datos para representar sus características.</p>
+            <ul class="tags" aria-label="Tecnologías de PokedexAndroid"><li>Kotlin</li><li>Android Studio</li><li>Jetpack Compose</li></ul>
+            <div class="project-links"><a href="https://github.com/Dywrench/PokedexAndroid" target="_blank" rel="noopener noreferrer">Ver repositorio <span aria-hidden="true">↗</span></a><a class="evidence-link" href="https://github.com/Dywrench/PokedexAndroid/blob/master/app/src/main/java/mx/itson/edu/composepokedex/MainActivity.kt" target="_blank" rel="noopener noreferrer">Interfaz Compose <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+        <div class="all-projects"><a class="button secondary" href="https://github.com/Dywrench?tab=repositories" target="_blank" rel="noopener noreferrer">Ver todos mis repositorios <span aria-hidden="true">↗</span></a></div>
+      </div>
+    </section>
+
+    <section id="experiencia" class="section experience-section container" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Trayectoria</p><h2 id="experience-title">Experiencia</h2></div>
+        <p>Experiencia en atención, orientación a usuarios y apoyo administrativo: competencias relevantes para el soporte TI.</p>
+      </div>
+      <div class="experience-list">
+        <article class="experience-card">
+          <div class="experience-meta"><span class="experience-date">Enero – mayo de 2026</span><span>México</span></div>
+          <div class="experience-content">
+            <h3>Practicante de servicio al cliente y movilidad académica</h3>
+            <p class="experience-org">Instituto Tecnológico de Sonora (ITSON)</p>
+            <ul>
+              <li>Orientación a estudiantes interesados en intercambios y programas de movilidad académica.</li>
+              <li>Atención de consultas, acompañamiento de procesos de movilidad y apoyo administrativo.</li>
+              <li>Elaboración de material de difusión y gestión de redes sociales del área.</li>
+            </ul>
+          </div>
+        </article>
+        <article class="experience-card">
+          <div class="experience-meta"><span class="experience-date">2021</span><span>Bogotá, Colombia</span></div>
+          <div class="experience-content">
+            <h3>Atención al usuario y ventas</h3>
+            <p class="experience-org">Veterinaria Mundo Pet</p>
+            <ul>
+              <li>Atención y orientación a clientes con mascotas.</li>
+              <li>Apoyo a las actividades de venta y servicio al público.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="habilidades" class="section skills-section container" aria-labelledby="skills-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Conocimientos aplicados</p><h2 id="skills-title">Habilidades técnicas</h2></div>
+        <p>Tecnologías utilizadas en proyectos y ejercicios de formación, junto con competencias de atención al usuario e idiomas.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><h3>Soporte e integración</h3><p>Configuración de entorno Windows, instalación de dependencias, scripts Batch y preparación de entornos Python. Práctica con Bluetooth y vJoy. Fundamentos de redes, Ethernet, conectividad IP, direccionamiento IPv4/IPv6 y configuración básica de routers y switches.</p><a href="https://github.com/Dywrench/Joy2WDance-Portable" target="_blank" rel="noopener noreferrer">Evidencia: Joy2WDance Portable <span aria-hidden="true">↗</span></a></article>
+        <article class="skill-card"><h3>Backend y datos</h3><p>Java, programación orientada a objetos, Spring Boot, APIs REST, CRUD, JPA, SQL, PostgreSQL y manejo de tokens JWT. Node.js, Express y Mongoose.</p><a href="https://github.com/Dywrench/foroAlura" target="_blank" rel="noopener noreferrer">Evidencia: foroAlura <span aria-hidden="true">↗</span></a></article>
+        <article class="skill-card"><h3>Desarrollo web</h3><p>HTML, CSS, JavaScript, TypeScript y Angular. Maquetación de interfaces y consumo de servicios HTTP.</p><a href="https://github.com/Dywrench/encriptadorTexto" target="_blank" rel="noopener noreferrer">Evidencia: encriptadorTexto <span aria-hidden="true">↗</span></a><a href="https://github.com/Dywrench/webzoologico" target="_blank" rel="noopener noreferrer">Evidencia: webzoologico <span aria-hidden="true">↗</span></a></article>
+        <article class="skill-card"><h3>Aplicaciones y herramientas</h3><p>C# y Unity; fundamentos de Kotlin, Android y Jetpack Compose; Git y GitHub. Fundamentos de OWASP Top 10.</p><a href="https://github.com/Dywrench/MonsterEscape" target="_blank" rel="noopener noreferrer">Evidencia: MonsterEscape <span aria-hidden="true">↗</span></a><a href="https://github.com/Dywrench/PokedexAndroid" target="_blank" rel="noopener noreferrer">Evidencia: PokedexAndroid <span aria-hidden="true">↗</span></a></article>
+        <article class="skill-card"><h3>Atención y competencias</h3><p>Atención y orientación a usuarios, comunicación clara, análisis y resolución de problemas, trabajo en equipo, organización y adaptabilidad.</p><a href="#experiencia">Ver experiencia de atención al usuario <span aria-hidden="true">↓</span></a></article>
+        <article class="skill-card"><h3>Idiomas</h3><div class="language-row"><span>Español</span><strong>Nativo</strong></div><div class="language-row"><span>Inglés</span><strong>B2 · Intermedio alto</strong></div></article>
+      </div>
+    </section>
+
+    <section id="sobre-mi" class="section about-section" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">Perfil</p><h2 id="about-title">Sobre mí</h2>
+          <p>Soy Juan Pablo Velásquez Hernández, estudiante de Ingeniería de Sistemas en Bogotá. Mi formación combina el desarrollo de software, bases de datos y aplicaciones con la experiencia de orientar y atender a personas.</p>
+          <p>Durante mi intercambio académico en México amplié mi formación en Ingeniería de Software y tuve la oportunidad de apoyar procesos de movilidad académica. Busco seguir creciendo en soporte TI de primer nivel y desarrollo junior.</p>
+        </div>
+        <div class="education">
+          <p class="eyebrow">Formación académica</p>
+          <div class="education-entry">
+            <h3>Ingeniería de Sistemas</h3>
+            <p>Fundación Universitaria Konrad Lorenz</p>
+            <span class="study-status"><span aria-hidden="true"></span> Próximo a iniciar 8.º semestre · 2027-1</span>
+            <p class="education-location">Bogotá, Colombia</p>
+          </div>
+          <div class="education-entry">
+            <h3>Intercambio en Ingeniería de Software</h3>
+            <p>Instituto Tecnológico de Sonora (ITSON)</p>
+            <p class="education-location">México · 2026-1</p>
+          </div>
+          <div class="education-entry">
+            <h3>Bachiller con énfasis en inglés</h3>
+            <p>Colegio Campestre Santa Ángela Merici · 2022</p>
+          </div>
+          <div class="education-entry">
+            <p class="eyebrow">Formación complementaria</p>
+            <h3>Oracle Next Education (ONE) y Alura Latam</h3>
+            <p>2024 – 2025 · Java, Spring Boot, APIs, JPA, Git/GitHub, fundamentos de IA y metodologías ágiles.</p>
+          </div>
+          <div class="education-entry">
+            <p class="eyebrow">Credencial académica</p>
+            <h3>CCNA: Introduction to Networks</h3>
+            <p>Cisco Networking Academy · Insignia emitida por Cisco. Redes, Ethernet, direccionamiento IPv4/IPv6, subnetting, conectividad IP y fundamentos de seguridad.</p>
+            <p class="education-location"><a href="https://www.credly.com/badges/36f28e54-f9b3-42b5-945f-ef8546d24b78/linked_in?t=tq8g46" target="_blank" rel="noopener noreferrer">Consultar mi credencial en Credly ↗</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="contacto" class="contact-section container" aria-labelledby="contact-title">
+      <div><p class="eyebrow">Contacto profesional</p><h2 id="contact-title">Conversemos.</h2><p>Interesado en oportunidades de soporte TI, prácticas y desarrollo junior.</p></div>
+      <div class="contact-actions">
+        <a class="button primary" href="mailto:jv88611@gmail.com">Escríbeme por correo <span aria-hidden="true">↗</span></a>
+        <a class="button secondary" href="https://github.com/Dywrench" target="_blank" rel="noopener noreferrer">GitHub · Dywrench <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><span>Dywrench · Juan Pablo Velásquez Hernández</span><a href="#inicio">Volver al inicio <span aria-hidden="true">↑</span></a></div></footer>
 </body>
 </html>
